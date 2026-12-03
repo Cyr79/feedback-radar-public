@@ -17,6 +17,14 @@ Part of the *Radar* family (Job Radar → Lead Radar → Feedback Radar): one ag
 5. Shows the top 5 new problems, NPS and CSAT on a static dashboard.
 6. Exposes everything to colleagues through an MCP server. Jira tickets are created only with `confirm=True`.
 
+## What's new in v17
+- Seven themes (Light, Night, Glass, Green, Orange, Red, Spectrum) picked with round colour swatches. Low-score badge is now navy.
+
+## What's new in v16
+- Three themes: Light, Night and Glass. Pick one with the buttons in the sidebar. The page remembers your choice. With nothing saved, it follows your system setting.
+- Every colour is now a CSS variable, so a new theme is one block of CSS.
+- The four top numbers count up when you change project or period. Reduced-motion users see no animation.
+
 ## What's new in v15
 - **Insights (hypothesis)** in the NPS and CSAT panels. Simple rules, no LLM. The panel picks the week where the score dropped most. Then it names the two themes unhappy users talked about most that week (NPS 0-6 or CSAT 1-3), with their Jira ticket and status. If there is no ticket, it says so.
 - Next step: link drops to releases. Jira fix versions and resolution dates are not in the data yet, so the radar can't say "the score fell after release X" today.
